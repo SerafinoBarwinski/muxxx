@@ -563,9 +563,9 @@ elseif(APPLE)
   endif()
 endif()
 
-project(muxxx VERSION 2.7.1 LANGUAGES C CXX)
+project(muxxx VERSION 2.7.2 LANGUAGES C CXX)
 # Work around missing version suffixes support https://gitlab.kitware.com/cmake/cmake/-/issues/16716
-set(MUXXX_VERSION_PRERELEASE "alpha") # set to "alpha" "beta" or ""
+set(MUXXX_VERSION_PRERELEASE "beta") # set to "alpha" "beta" or ""
 
 set(CMAKE_PROJECT_HOMEPAGE_URL "https://www.mixxx.org")
 set(
@@ -1572,6 +1572,7 @@ add_library(
   src/nativeeventhandlerwin.cpp
   src/network/jsonwebtask.cpp
   src/network/networktask.cpp
+  src/network/rest/restapiserver.cpp
   src/network/webtask.cpp
   src/preferences/colorpaletteeditor.cpp
   src/preferences/colorpaletteeditor.cpp
@@ -1604,6 +1605,8 @@ add_library(
   src/preferences/dialog/dlgprefmixerdlg.ui
   src/preferences/dialog/dlgprefrecord.cpp
   src/preferences/dialog/dlgprefrecorddlg.ui
+  src/preferences/dialog/dlgprefrestapi.cpp
+  src/preferences/dialog/dlgprefrestapidlg.ui
   src/preferences/dialog/dlgprefreplaygain.cpp
   src/preferences/dialog/dlgprefreplaygaindlg.ui
   src/preferences/dialog/dlgprefsound.cpp
