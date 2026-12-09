@@ -17,10 +17,10 @@ See [MUXXX_CHANGES.md](MUXXX_CHANGES.md).
 
 To get started with Muxxx:
 
-1. For live use, [download the latest stable version][download-stable].
-2. For experimentation and testing, [download a development release][download-testing].
+1. For live use, [download the latest stable version](https://github.com/SerafinoBarwinski/muxxx/releases).
+2. For experimentation and testing, download a development release (Nightly)
 3. To live on the bleeding edge, clone the repo:
-    git clone <https://github.com/serafinobarwinski/muxxx.git>
+    git clone https://github.com/serafinobarwinski/muxxx.git
 
 ## Platform support
 
