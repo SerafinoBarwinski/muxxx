@@ -29,6 +29,7 @@
         <file>images/library/ic_library_traktor.svg</file>
         <file>images/library/ic_library_rekordbox.svg</file>
         <file>images/library/ic_library_serato.svg</file>
+        <file>images/library/ic_library_youtubemusic.svg</file>
       <!-- logo and icons for 'About' dialog -->
         <file>images/muxxx_logo.svg</file>
         <file>images/icons/scalable/apps/muxxx.svg</file>
@@ -106,5 +107,6 @@
         <file>shaders/rgbsignal.frag</file>
         <file>shaders/stackedsignal.frag</file>
         <file>rest/index.html</file>
+        <file>rest/showoff.html</file>
     </qresource>
 </RCC>

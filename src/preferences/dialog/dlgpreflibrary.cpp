@@ -344,6 +344,8 @@ void DlgPrefLibrary::slotUpdate() {
             ConfigKey("[Library]", "ShowRekordboxLibrary"), true));
     checkBox_show_serato->setChecked(m_pConfig->getValue(
             ConfigKey("[Library]", "ShowSeratoLibrary"), true));
+    checkBox_show_youtubemusic->setChecked(m_pConfig->getValue(
+            ConfigKey("[Library]", "ShowYouTubeMusicLibrary"), true));
 
     m_dateFormat = m_pConfig->getValue(
             kDateFormatConfigKey,
@@ -635,6 +637,8 @@ void DlgPrefLibrary::slotApply() {
             ConfigValue((int)checkBox_show_rekordbox->isChecked()));
     m_pConfig->set(ConfigKey("[Library]", "ShowSeratoLibrary"),
             ConfigValue((int)checkBox_show_serato->isChecked()));
+    m_pConfig->set(ConfigKey("[Library]", "ShowYouTubeMusicLibrary"),
+            ConfigValue((int)checkBox_show_youtubemusic->isChecked()));
 
     int coverartfetcherquality_status;
     if (radioButton_cover_art_fetcher_highest->isChecked()) {
