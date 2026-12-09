@@ -1,11 +1,14 @@
 [![Muxxx Release](https://github.com/SerafinoBarwinski/muxxx/actions/workflows/full-release.yml/badge.svg)](https://github.com/SerafinoBarwinski/muxxx/actions/workflows/full-release.yml)
+
 # Muxxx
+
 [Muxxx] is a community fork of the well-known [Mixxx](https://mixxx.org/) DJ software.
 
 This fork aims to introduce long-awaited features and bug fixes, with a particular focus on improving integration with other software.
 Muxxx now includes a built-in REST API for local integrations (see Preferences > Integrations > REST API).
 Planned additions include integration with the open-source lighting software OpenRGB.
-(And perhaps, at some point, the streaming of songs as well...)
+A YouTube Music library feature lets you search and browse your playlists and
+liked music once you sign in; tracks are cached locally for playback. (Work in progress)
 
 What is different from Mixxx?
 See [MUXXX_CHANGES.md](MUXXX_CHANGES.md).
@@ -17,7 +20,7 @@ To get started with Muxxx:
 1. For live use, [download the latest stable version][download-stable].
 2. For experimentation and testing, [download a development release][download-testing].
 3. To live on the bleeding edge, clone the repo:
-    git clone https://github.com/serafinobarwinski/muxxx.git
+    git clone <https://github.com/serafinobarwinski/muxxx.git>
 
 ## Platform support
 

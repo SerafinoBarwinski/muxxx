@@ -563,7 +563,7 @@ elseif(APPLE)
   endif()
 endif()
 
-project(muxxx VERSION 2.7.4 LANGUAGES C CXX)
+project(muxxx VERSION 2.7.5 LANGUAGES C CXX)
 # Work around missing version suffixes support https://gitlab.kitware.com/cmake/cmake/-/issues/16716
 set(MUXXX_VERSION_PRERELEASE "beta") # set to "alpha" "beta" or ""
 
@@ -1547,6 +1547,14 @@ add_library(
   src/library/traktor/traktorfeature.cpp
   src/library/treeitem.cpp
   src/library/treeitemmodel.cpp
+  src/library/youtubemusic/youtubemusiccache.cpp
+  src/library/youtubemusic/youtubemusicclient.cpp
+  src/library/youtubemusic/youtubemusicfeature.cpp
+  src/library/youtubemusic/youtubemusiclogindialog.cpp
+  src/library/youtubemusic/youtubemusicparser.cpp
+  src/library/youtubemusic/youtubemusicservice.cpp
+  src/library/youtubemusic/youtubemusictablemodel.cpp
+  src/library/youtubemusic/youtubemusictracktablefilter.cpp
   src/mixer/auxiliary.cpp
   src/mixer/baseplayer.cpp
   src/mixer/basetrackplayer.cpp
@@ -3007,6 +3015,7 @@ if(BUILD_TESTING)
     src/test/wbatterytest.cpp
     src/test/wpushbutton_test.cpp
     src/test/wwidgetstack_test.cpp
+    src/test/youtubemusicparsertest.cpp
     src/util/moc_included_test.cpp
     src/test/helpers/log_test.cpp
   )

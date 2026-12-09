@@ -20,6 +20,23 @@ Muxxx is a community fork of [Mixxx](https://mixxx.org/). This file lists the di
 - The release description lists the commit messages since the previous tag.
 - Manual release runs are possible from the GitHub Actions page.
 
+## YouTube Music
+
+- New library feature "YouTube Music". Sign in with the cookies of a signed in
+  YouTube Music session (paste the Cookie request header or import a
+  cookies.txt file in Netscape format).
+- Browse your liked music, playlists and albums, or search. Tracks are
+  downloaded into a cache directory in the settings directory as ordinary
+  audio files and then played from disk. Only audio streams in regular
+  quality are used; streams reserved for YouTube Premium are not.
+- The cache size can be set in ~/.muxxx/muxxx.cfg as cache_size_mb under
+  [YouTubeMusic]; default is 2048. The cache can be cleared from the
+  feature's home page.
+- Requires a decoder for AAC (M4A), e.g. FFmpeg or an AAC decoder.
+- Note: Cookies
+  are stored unencrypted in your Muxxx settings.
+- The feature can be hidden in the Library preferences.
+
 ## REST API
 
 - Muxxx includes a built-in REST API (Preferences > Integrations > REST API).
