@@ -20,6 +20,7 @@
 #include "mixer/playermanager.h"
 #include "moc_youtubemusicfeature.cpp"
 #include "sources/soundsourceproxy.h"
+#include "track/track.h"
 #include "widget/wlibrary.h"
 #include "widget/wlibrarysidebar.h"
 #include "widget/wlibrarytextbrowser.h"
