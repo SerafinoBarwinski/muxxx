@@ -99,7 +99,6 @@ jobs:
           echo "should_release=${SHOULD_RELEASE}" >> "${GITHUB_OUTPUT}"
 
   build:
-    name: Build
     needs:
       - prepare
     if: needs.prepare.outputs.should_release == 'true'
